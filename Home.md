@@ -1,0 +1,1 @@
+Twitch Muter is a Google chrome extension that makes managing twitch tabs easier. It simply works by muting inactive twitch tabs, and on tab switches, it mutes the old tab and un-mutes the new tab.
