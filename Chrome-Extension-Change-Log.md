@@ -1,3 +1,6 @@
+###Version 1.3
+- Fixed bug where disabling addon didn't forget old tabs
+
 ###Version 1.2
 - Toggling the extension on will now mute all the twitch tabs
 - Just need to toggle it with twitch tabs open and itll work, no other work must be done before hand
